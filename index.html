@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+        <script  defer src="./script/app.js"></script>
+    <title>MK</title>
+</head>
+
+<body>
+    <header class="header">
+        <video class="bg-video" autoplay loop muted playsinline>
+            <source src="./img/192283-892475138.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="header__text-box">
+            <h1 class="header__text">MK</h1>
+            <p class="header__paragraph margin-b-large">let build something great</p>
+            <a href="#section-offers" class="btn btn--white btn--animated">build</a>
+
+        </div>
+    </header>
+    <main>
+        <section class="offers" id="section-offers">
+            <div class="u-center-text u-margin-bottom-big">
+                <h2 class="heading-primary text-center">
+                    What I offer
+                </h2>
+            </div>
+            <div class="offers__container" id="outer-container">
+                <div class="offers__inner-container" id="inner-container">
+
+
+                    <div class="offers__item offers__item--1" data-seq="-1">
+                        <ion-icon name="code-slash-outline" class="offers__icon"></ion-icon>
+                        <h3 class="heading-tertiary u-margin-bottom-small">Web Development</h3>
+                        <p class="offers__text">
+                            I build responsive and dynamic websites using the latest technologies like HTML, CSS,
+                            JavaScript, and frameworks like React and Vue.js.
+                        </p>
+                    </div>
+                    <div class="offers__item offers__item--2" data-seq="0">
+                        <ion-icon name="phone-portrait-outline" class="offers__icon"></ion-icon>
+                        <h3 class="heading-tertiary u-margin-bottom-small">Mobile App Development</h3>
+                        <p class="offers__text">
+                            I create user-friendly mobile applications for both iOS and Android platforms using Flutter
+                            and
+                            React Native.
+                        </p>
+                    </div>
+                    <div class="offers__item offers__item--3" data-seq="1">
+                      <img class="offers__icon" src="./SVG/video.svg"   alt=""> 
+                        <h3 class="heading-tertiary u-margin-bottom-small">Cloud Solutions</h3>
+                        <p class="offers__text">
+                            I provide cloud integration services, helping businesses migrate to cloud platforms like
+                            AWS,
+                            Azure, and Google Cloud for better scalability and performance.
+                        </p>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button class="controls__btn controls__next" id="btn-next">&gt;</button>
+                    <button class="controls__btn controls__prev" id="btn-prev">
+                        &lt; </button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__text-box">
+            <p class="footer__text">
+                &copy; 2025 by MK. All rights reserved.
+            </p>
+            <div class="footer__social-links">
+                <a href="#" class="footer__link"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#" class="footer__link"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#" class="footer__link"><ion-icon name="logo-linkedin"></ion-icon></a>
+                <a href="#" class="footer__link"><ion-icon name="logo-github"></ion-icon></a>
+            </div>
+</body>
+
+</html>

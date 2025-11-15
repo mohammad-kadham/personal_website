@@ -1,0 +1,12 @@
+@use "./pages/home";
+
+@use "./base/reset";
+@use "./base/variables";
+@use "./base/typography";
+
+@use "./components/bg-video";
+@use "./components/buttons";
+@use "./components/offer";
+@use "./components/carousel";
+
+@use "./util/helper";

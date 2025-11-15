@@ -1,0 +1,57 @@
+@use "../base/variables";
+
+.controls {
+
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  
+
+    &__btn {
+        background-color: variables.$color-secondary;
+        border: none;
+        color: variables.$color-white;
+
+        display: inline-block;
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        font-size: 2.5rem;
+        box-shadow: 0 5px 5px rgba(0, 0, 0, 0.7);
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: translateX(-50%);
+
+    }
+
+    &__next {
+
+        transform: translateX(100%);
+
+        &:hover {
+            transform: translate(100%, -10%);
+            
+        }
+         &:active {
+            transform: translate(100%, 0%);
+            
+        }
+    }
+
+    &__prev {
+        transform: translateX(-200%);
+
+        &:hover {
+            transform: translate(-200%, -10%);
+        }
+
+        &:active {
+            transform: translate(-200%, 0%);
+            
+        }
+    }
+}

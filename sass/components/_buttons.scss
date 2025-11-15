@@ -1,0 +1,21 @@
+@use "../base/variables";
+
+.btn {
+
+   
+        background-color: variables.$color-primary;
+        color: variables.$color-white;
+        padding: 1rem 2rem;
+        border-radius: 2rem;
+        text-transform: uppercase;
+text-decoration: none;
+        font-size: 1.6rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+    
+    &:hover {
+        background-color: variables.$color-secondary;
+    }
+
+}

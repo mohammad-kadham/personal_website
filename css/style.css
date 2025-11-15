@@ -1,0 +1,209 @@
+.header {
+  height: 100vh;
+  background-image: linear-gradient(30deg, rgba(0, 0, 0, 0.3), rgba(255, 255, 255, 0.7));
+}
+.header__text-box {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.header__text {
+  font-size: 10rem;
+  color: #6F00FF;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  letter-spacing: 2rem;
+}
+.header__paragraph {
+  font-size: 2rem;
+  color: #6F00FF;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  letter-spacing: 0.5rem;
+}
+
+.offers {
+  height: 100vh;
+  padding: 10rem 0;
+  background-color: #3B0270;
+}
+
+.footer {
+  height: 20vh;
+  background-color: #000000;
+  position: relative;
+}
+.footer__text-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.footer__text {
+  font-size: 2rem;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  letter-spacing: 0.5rem;
+}
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "SUSE Mono", sans-serif;
+  color: #000000;
+}
+
+.heading-primary {
+  font-size: 5rem;
+  color: #FFFFFF;
+  font-weight: 800;
+  letter-spacing: 1rem;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.btn {
+  background-color: #3B0270;
+  color: #FFFFFF;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn:hover {
+  background-color: #6F00FF;
+}
+
+.offers__container {
+  position: relative;
+  height: 40rem;
+  overflow: hidden;
+}
+.offers__inner-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+  gap: 3rem;
+  margin: 0 auto;
+  position: relative;
+  transition: all 3.5s ease;
+}
+.offers__item {
+  background-color: #FFFFFF;
+  background-size: cover;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.2);
+  text-align: center;
+  height: 20rem;
+  width: 30rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  transition: all 0.5s ease;
+}
+.offers__item h3 {
+  color: #FFFFFF;
+}
+.offers__item--1 {
+  background-image: linear-gradient(to right bottom, rgba(255, 255, 255, 0.8), rgba(111, 0, 255, 0.8)), url("../../img/peter-stumpf-FhZEpxtTI_Y-unsplash.jpg");
+}
+.offers__item--2 {
+  background-image: linear-gradient(to right bottom, rgba(255, 255, 255, 0.8), rgba(111, 0, 255, 0.8)), url("../../img/ferenc-almasi-eYpcLDXHVb0-unsplash.jpg");
+}
+.offers__item--3 {
+  background-image: linear-gradient(to right bottom, rgba(255, 255, 255, 0.8), rgba(111, 0, 255, 0.8)), url("../../img/conny-schneider-xuTJZ7uD7PI-unsplash.jpg");
+}
+.offers__text {
+  font-size: 1rem;
+  color: #FFFFFF;
+}
+.offers__icon {
+  width: 5rem;
+  height: 5rem;
+  margin: 0 auto;
+  margin-bottom: 1rem;
+  filter: invert(1) sepia(1) saturate(5) hue-rotate(175deg);
+}
+
+.controls {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.controls__btn {
+  background-color: #6F00FF;
+  border: none;
+  color: #FFFFFF;
+  display: inline-block;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 2.5rem;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.7);
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-50%);
+}
+.controls__next {
+  transform: translateX(100%);
+}
+.controls__next:hover {
+  transform: translate(100%, -10%);
+}
+.controls__next:active {
+  transform: translate(100%, 0%);
+}
+.controls__prev {
+  transform: translateX(-200%);
+}
+.controls__prev:hover {
+  transform: translate(-200%, -10%);
+}
+.controls__prev:active {
+  transform: translate(-200%, 0%);
+}
+
+.margin-b-small {
+  margin-bottom: 1.5rem;
+}
+
+.margin-b-medium {
+  margin-bottom: 3rem;
+}
+
+.margin-b-large {
+  margin-bottom: 4.5rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/*# sourceMappingURL=style.css.map */
